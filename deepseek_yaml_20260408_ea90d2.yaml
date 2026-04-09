@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: bcgame-prediction-bot
+    runtime: image
+    repo: https://github.com/YOUR_USERNAME/bcgame-prediction-bot
+    plan: free
+    envVars:
+      - key: TELEGRAM_BOT_TOKEN
+        sync: false
+      - key: BC_GAME_WS_URL
+        value: wss://bc.game/socket.io/?EIO=4&transport=websocket
+      - key: TZ
+        value: Africa/Lagos
+    healthCheckPath: /
+    autoDeploy: true

@@ -1,0 +1,21 @@
+bcgame-prediction-bot/
+├── .github/
+│   └── workflows/
+│       └── deploy.yml
+├── src/
+│   ├── __init__.py
+│   ├── main.py
+│   ├── web_collector.py
+│   ├── websocket_listener.py
+│   ├── predictor.py
+│   ├── signal_generator.py
+│   ├── telegram_bot.py
+│   └── utils.py
+├── data/
+│   └── .gitkeep
+├── requirements.txt
+├── Dockerfile
+├── render.yaml
+├── .env.example
+├── .gitignore
+└── README.md
